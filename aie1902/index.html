@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>时间序列预测项目</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+        .card-header {
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .card-header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        .card-header p {
+            opacity: 0.9;
+            font-size: 15px;
+        }
+        .card-body {
+            padding: 30px;
+        }
+        .section-title {
+            color: #333;
+            font-size: 18px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #11998e;
+        }
+        .project-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .project-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .project-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .project-item h3 {
+            color: #11998e;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        .project-item p {
+            color: #666;
+            font-size: 13px;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+        .project-item code {
+            display: block;
+            background: #e9ecef;
+            padding: 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            color: #333;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .feature {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        .feature i {
+            font-size: 32px;
+            margin-bottom: 10px;
+            color: #667eea;
+        }
+        .feature h4 {
+            color: #333;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+        .feature p {
+            color: #666;
+            font-size: 12px;
+        }
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .tech-tag {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 30px;
+            opacity: 0.8;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="card-header">
+                <h1>📊 时间序列预测项目</h1>
+                <p>基于Python和Streamlit的数据分析与预测应用</p>
+            </div>
+            <div class="card-body">
+                <div>
+                    <h2 class="section-title">🎯 项目功能</h2>
+                    <div class="features">
+                        <div class="feature">
+                            <i>📈</i>
+                            <h4>单步预测</h4>
+                            <p>使用线性回归模型预测下一个时间点的值</p>
+                        </div>
+                        <div class="feature">
+                            <i>🔄</i>
+                            <h4>滚动回测</h4>
+                            <p>80%训练集 + 20%测试集的滚动预测评估</p>
+                        </div>
+                        <div class="feature">
+                            <i>📉</i>
+                            <h4>股票预测</h4>
+                            <p>使用Prophet模型预测股票收盘价</p>
+                        </div>
+                        <div class="feature">
+                            <i>📁</i>
+                            <h4>数据导出</h4>
+                            <p>支持导出预测结果到Excel/CSV文件</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 30px;">
+                    <h2 class="section-title">💻 项目文件</h2>
+                    <div class="project-list">
+                        <div class="project-item">
+                            <h3>📄 app.py</h3>
+                            <p>时间序列预测Web应用 - 支持Excel数据上传、单步预测、滚动回测评估</p>
+                            <code>streamlit run app.py</code>
+                        </div>
+                        <div class="project-item">
+                            <h3>📄 stock_prophet_app.py</h3>
+                            <p>股票股价预测Web应用 - 使用Prophet模型进行股价预测</p>
+                            <code>streamlit run stock_prophet_app.py</code>
+                        </div>
+                        <div class="project-item">
+                            <h3>📄 requirements.txt</h3>
+                            <p>项目依赖列表 - 包含所有需要安装的Python包</p>
+                            <code>pip install -r requirements.txt</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 30px;">
+                    <h2 class="section-title">🛠️ 技术栈</h2>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Streamlit</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">NumPy</span>
+                        <span class="tech-tag">Prophet</span>
+                        <span class="tech-tag">Scikit-learn</span>
+                        <span class="tech-tag">Plotly</span>
+                        <span class="tech-tag">Matplotlib</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>运行命令: streamlit run app.py</p>
+        </div>
+    </div>
+</body>
+</html>
